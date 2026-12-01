@@ -2,14 +2,14 @@
 
 ## Status
 
-| ID    | Title                          | Status      | Blocked by                 | Completed |
-| ----- | ------------------------------ | ----------- | -------------------------- | --------- |
-| T-000 | Scaffolding the API project    | Done        | —                          | 2026-12-01 |
-| T-001 | Creating users through the API | Todo        | T-000                      | —         |
-| T-002 | Reading users through the API  | Todo        | T-001                      | —         |
-| T-003 | Updating users through the API | Todo        | T-001                      | —         |
-| T-004 | Deleting users through the API | Todo        | T-001                      | —         |
-| T-005 | Verifying CRUD with Postman    | Todo        | T-001, T-002, T-003, T-004 | —         |
+| ID    | Title                          | Status | Blocked by                 | Completed  |
+| ----- | ------------------------------ | ------ | -------------------------- | ---------- |
+| T-000 | Scaffolding the API project    | Done   | —                          | 2026-12-01 |
+| T-001 | Creating users through the API | Done   | T-000                      | 2026-12-01 |
+| T-002 | Reading users through the API  | Todo   | T-001                      | —          |
+| T-003 | Updating users through the API | Todo   | T-001                      | —          |
+| T-004 | Deleting users through the API | Todo   | T-001                      | —          |
+| T-005 | Verifying CRUD with Postman    | Todo   | T-001, T-002, T-003, T-004 | —          |
 
 ## T-000 — Scaffolding the API project
 

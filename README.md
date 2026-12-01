@@ -1,20 +1,25 @@
 # User CRUD API
 
-A REST API for creating, reading, updating, and deleting user records.
+A Node.js and Express project scaffold for a MongoDB-backed user CRUD API.
 
 <!-- TODO: add screenshot/GIF -->
 
 ## Problem it solves
 
-API consumers need a simple way to manage user records with validated input and clear HTTP responses. This project provides basic user CRUD endpoints for Node.js applications and API testing.
+The project is intended to provide API consumers with a simple way to manage user records using validated input and clear HTTP responses. The initial scaffold sets up the application structure, database connection, and development checks.
+
+## Current features
+
+- Express application and MongoDB/Mongoose connection scaffold.
+- Environment-based configuration with `dotenv`.
+- Jest/Supertest test tooling, ESLint, and Prettier commands.
 
 ## Tech stack
 
-- Node.js
-- Express
-- MongoDB
-- Mongoose
-- Postman
+- Node.js with Express
+- MongoDB with Mongoose
+- Jest and Supertest
+- ESLint and Prettier
 
 ## Getting started
 
@@ -22,7 +27,7 @@ API consumers need a simple way to manage user records with validated input and 
 
 - Node.js
 - npm
-- MongoDB
+- MongoDB, either local or hosted
 
 ### Install
 
@@ -30,17 +35,30 @@ API consumers need a simple way to manage user records with validated input and 
 npm install
 ```
 
-### Environment variables
+### Configure environment
 
-`TODO: document the MongoDB and server environment variable names and a safe .env.example.`
+Create a `.env` file in the project root using `.env.example` as a template:
+
+```env
+MONGO_URI=mongodb://127.0.0.1:27017/user-crud-api
+PORT=8080
+```
+
+Use your database provider's URI if MongoDB is hosted. Keep credentials in `.env`; do not commit that file.
 
 ### Run
 
-`TODO: add the run command from package.json scripts once configured.`
+`TODO: add an npm start script and document the start command.`
 
-### Test
+### Test and code checks
 
-`TODO: add the test command from package.json scripts once configured.`
+```bash
+npm run test
+npm run lint
+npm run format
+```
+
+Use `npm run format` to format files. It may modify files in the project.
 
 ## Project structure
 
@@ -50,19 +68,18 @@ src/
   controllers/
   models/
   routes/
-  tests/
-  postman/
+tests/
+postman/
 docs/
   specs/
 ```
 
 ## Architecture
 
-Express exposes the REST endpoints, while Mongoose maps requests to the MongoDB-backed `User` model. Each user requires a `name` and a unique `email`. Requests are handled through routes and controllers, and Postman is used for manual endpoint checks. See [architecture details](docs/specs/architecture.md).
+Express exposes the API, route handlers call controllers, and Mongoose provides MongoDB persistence through the User model. The Postman collection is intended for manual API checks. See [architecture details](docs/specs/architecture.md).
 
 ## Roadmap
 
-- Scaffold the API project.
 - Create users through the API.
 - Read users through the API.
 - Update users through the API.
